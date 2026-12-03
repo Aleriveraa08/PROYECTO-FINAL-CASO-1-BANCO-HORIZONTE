@@ -116,6 +116,6 @@ git init
 git add .
 git commit -m "Proyecto Final Caso 1: Banco Horizonte - Analisis, modelo ML y documentacion"
 git branch -M main
-git remote add origin https://github.com/<tu-usuario>/banco-horizonte-proyecto-final.git
+git remote add origin https://github.com/Aleriveraa08/PROYECTO-FINAL-CASO-1-BANCO-HORIZONTE.git
 git push -u origin main
 ```
