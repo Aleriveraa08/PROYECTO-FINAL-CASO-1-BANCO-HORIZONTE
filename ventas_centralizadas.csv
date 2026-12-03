@@ -1,0 +1,109 @@
+fecha,producto,monto_usd,meta_usd,sucursal,mes
+2025-12-02,Préstamo personal,156603.86,150800.0,Panamá,2025-12
+2025-12-14,Tarjeta de crédito,49172.41,49920.0,Panamá,2025-12
+2025-12-14,Cuenta de ahorro,38091.1,33280.0,Panamá,2025-12
+2026-01-08,Préstamo personal,145670.09,153514.4,Panamá,2026-01
+2026-01-15,Tarjeta de crédito,48178.06,50818.56,Panamá,2026-01
+2026-01-05,Cuenta de ahorro,32183.63,33879.04,Panamá,2026-01
+2026-02-05,Préstamo personal,141258.23,156228.8,Panamá,2026-02
+2026-02-20,Tarjeta de crédito,48335.8,51717.12,Panamá,2026-02
+2026-02-13,Cuenta de ahorro,31403.51,34478.08,Panamá,2026-02
+2026-03-16,Préstamo personal,153936.68,158943.2,Panamá,2026-03
+2026-03-14,Tarjeta de crédito,49194.1,52615.68,Panamá,2026-03
+2026-03-10,Cuenta de ahorro,34560.13,35077.12,Panamá,2026-03
+2026-04-04,Préstamo personal,154527.3,161657.6,Panamá,2026-04
+2026-04-06,Tarjeta de crédito,50350.85,53514.24,Panamá,2026-04
+2026-04-07,Cuenta de ahorro,35317.61,35676.16,Panamá,2026-04
+2026-05-14,Préstamo personal,156992.18,164372.0,Panamá,2026-05
+2026-05-20,Tarjeta de crédito,53831.14,54412.8,Panamá,2026-05
+2026-05-08,Cuenta de ahorro,33760.58,36275.2,Panamá,2026-05
+2026-06-08,Préstamo personal,170407.13,167086.4,Panamá,2026-06
+2026-06-10,Tarjeta de crédito,53602.77,55311.36,Panamá,2026-06
+2026-06-19,Cuenta de ahorro,33589.99,36874.24,Panamá,2026-06
+2026-07-18,Préstamo personal,151535.24,169800.8,Panamá,2026-07
+2026-07-05,Tarjeta de crédito,54468.21,56209.92,Panamá,2026-07
+2026-07-08,Cuenta de ahorro,35982.9,37473.28,Panamá,2026-07
+2026-08-13,Préstamo personal,159269.85,172515.2,Panamá,2026-08
+2026-08-10,Tarjeta de crédito,53629.5,57108.48,Panamá,2026-08
+2026-08-09,Cuenta de ahorro,35854.52,38072.32,Panamá,2026-08
+2026-09-15,Préstamo personal,175137.32,175229.6,Panamá,2026-09
+2026-09-04,Tarjeta de crédito,56289.08,58007.04,Panamá,2026-09
+2026-09-15,Cuenta de ahorro,35802.18,38671.36,Panamá,2026-09
+2026-10-10,Préstamo personal,182220.52,177944.0,Panamá,2026-10
+2026-10-13,Tarjeta de crédito,58474.44,58905.6,Panamá,2026-10
+2026-10-20,Cuenta de ahorro,41470.18,39270.4,Panamá,2026-10
+2026-11-12,Préstamo personal,216963.21,180658.4,Panamá,2026-11
+2026-11-16,Tarjeta de crédito,73536.45,59804.16,Panamá,2026-11
+2026-11-11,Cuenta de ahorro,44534.4,39869.44,Panamá,2026-11
+2025-12-17,Préstamo personal,89096.56,83640.0,David,2025-12
+2025-12-12,Tarjeta de crédito,29637.58,27540.0,David,2025-12
+2025-12-02,Cuenta de ahorro,23497.08,21420.0,David,2025-12
+2026-01-17,Préstamo personal,84542.18,85145.52,David,2026-01
+2026-01-15,Tarjeta de crédito,29079.18,28035.72,David,2026-01
+2026-01-11,Cuenta de ahorro,22795.69,21805.56,David,2026-01
+2026-02-10,Préstamo personal,78686.69,86651.04,David,2026-02
+2026-02-20,Tarjeta de crédito,25374.06,28531.44,David,2026-02
+2026-02-15,Cuenta de ahorro,19767.64,22191.12,David,2026-02
+2026-03-15,Préstamo personal,82877.36,88156.56,David,2026-03
+2026-03-13,Tarjeta de crédito,30114.17,29027.16,David,2026-03
+2026-03-09,Cuenta de ahorro,22390.09,22576.68,David,2026-03
+2026-04-19,Préstamo personal,83090.36,89662.08,David,2026-04
+2026-04-18,Tarjeta de crédito,26676.67,29522.88,David,2026-04
+2026-04-03,Cuenta de ahorro,21804.13,22962.24,David,2026-04
+2026-05-19,Préstamo personal,87035.24,91167.6,David,2026-05
+2026-05-20,Tarjeta de crédito,30913.24,30018.6,David,2026-05
+2026-05-07,Cuenta de ahorro,22732.42,23347.8,David,2026-05
+2026-06-03,Préstamo personal,88189.85,92673.12,David,2026-06
+2026-06-03,Tarjeta de crédito,29677.2,30514.32,David,2026-06
+2026-06-19,Cuenta de ahorro,24867.31,23733.36,David,2026-06
+2026-07-11,Préstamo personal,87941.73,94178.64,David,2026-07
+2026-07-05,Tarjeta de crédito,29486.9,31010.04,David,2026-07
+2026-07-05,Cuenta de ahorro,21216.49,24118.92,David,2026-07
+2026-08-13,Préstamo personal,91004.75,95684.16,David,2026-08
+2026-08-14,Tarjeta de crédito,29701.39,31505.76,David,2026-08
+2026-08-16,Cuenta de ahorro,24756.24,24504.48,David,2026-08
+2026-09-19,Préstamo personal,86892.45,97189.68,David,2026-09
+2026-09-15,Tarjeta de crédito,28825.29,32001.48,David,2026-09
+2026-09-17,Cuenta de ahorro,24530.76,24890.04,David,2026-09
+2026-10-04,Préstamo personal,105612.84,98695.2,David,2026-10
+2026-10-09,Tarjeta de crédito,32219.36,32497.2,David,2026-10
+2026-10-07,Cuenta de ahorro,23594.52,25275.6,David,2026-10
+2026-11-13,Préstamo personal,100333.9,100200.72,David,2026-11
+2026-11-19,Tarjeta de crédito,36181.31,32992.92,David,2026-11
+2026-11-08,Cuenta de ahorro,27724.66,25661.16,David,2026-11
+2025-12-12,Préstamo personal,76184.4,69120.0,Colón,2025-12
+2025-12-14,Tarjeta de crédito,25717.79,24840.0,Colón,2025-12
+2025-12-08,Cuenta de ahorro,18337.11,17280.0,Colón,2025-12
+2026-01-02,Préstamo personal,68517.18,70364.16,Colón,2026-01
+2026-01-10,Tarjeta de crédito,22569.04,25287.12,Colón,2026-01
+2026-01-06,Cuenta de ahorro,16372.1,17591.04,Colón,2026-01
+2026-02-20,Préstamo personal,61255.01,71608.32,Colón,2026-02
+2026-02-18,Tarjeta de crédito,24331.93,25734.24,Colón,2026-02
+2026-02-18,Cuenta de ahorro,14965.7,17902.08,Colón,2026-02
+2026-03-07,Préstamo personal,70327.2,72852.48,Colón,2026-03
+2026-03-07,Tarjeta de crédito,24744.61,26181.36,Colón,2026-03
+2026-03-17,Cuenta de ahorro,16516.16,18213.12,Colón,2026-03
+2026-04-05,Préstamo personal,66503.93,74096.64,Colón,2026-04
+2026-04-20,Tarjeta de crédito,25455.19,26628.48,Colón,2026-04
+2026-04-10,Cuenta de ahorro,18225.15,18524.16,Colón,2026-04
+2026-05-18,Préstamo personal,74856.69,75340.8,Colón,2026-05
+2026-05-15,Tarjeta de crédito,24751.77,27075.6,Colón,2026-05
+2026-05-15,Cuenta de ahorro,15841.29,18835.2,Colón,2026-05
+2026-06-15,Préstamo personal,67397.38,76584.96,Colón,2026-06
+2026-06-15,Tarjeta de crédito,23804.05,27522.72,Colón,2026-06
+2026-06-04,Cuenta de ahorro,17367.12,19146.24,Colón,2026-06
+2026-07-03,Préstamo personal,71069.55,77829.12,Colón,2026-07
+2026-07-06,Tarjeta de crédito,26585.97,27969.84,Colón,2026-07
+2026-07-06,Cuenta de ahorro,15220.57,19457.28,Colón,2026-07
+2026-08-13,Préstamo personal,78212.05,79073.28,Colón,2026-08
+2026-08-03,Tarjeta de crédito,26419.66,28416.96,Colón,2026-08
+2026-08-08,Cuenta de ahorro,18482.82,19768.32,Colón,2026-08
+2026-09-08,Préstamo personal,79563.98,80317.44,Colón,2026-09
+2026-09-14,Tarjeta de crédito,28589.34,28864.08,Colón,2026-09
+2026-09-14,Cuenta de ahorro,18567.33,20079.36,Colón,2026-09
+2026-10-07,Préstamo personal,76170.58,81561.6,Colón,2026-10
+2026-10-10,Tarjeta de crédito,26848.03,29311.2,Colón,2026-10
+2026-10-18,Cuenta de ahorro,18790.85,20390.4,Colón,2026-10
+2026-11-12,Préstamo personal,89154.23,82805.76,Colón,2026-11
+2026-11-11,Tarjeta de crédito,28879.49,29758.32,Colón,2026-11
+2026-11-16,Cuenta de ahorro,19291.73,20701.44,Colón,2026-11
