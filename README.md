@@ -14,11 +14,11 @@
 
 Este repositorio documenta la solución integral desarrollada bajo las cinco etapas de **«El Camino del Dato»**:
 
-1. **Obtener (SQL / CSV):** Carga de tres archivos CSV independientes por sucursal (`ventas_panama.csv`, `ventas_david.csv`, `ventas_colon.csv`), tabla de cartera (`cartera_clientes.csv`) y consultas SQL en SQLite (`banco_horizonte.db`).
+1. **Obtener (SQL / CSV):** Carga de tres archivos CSV independientes por sucursal (`ventas_panama.csv`, `ventas_david.csv`, `ventas_colon.csv`), tabla de cartera (`cartera_clientes.csv`).
 2. **Preparar (Python · Pandas y NumPy):** Consolidación mediante `pd.concat()`, depuración de 3 valores nulos y 3 registros duplicados (`dropna().drop_duplicates()`), exportación de `ventas_centralizadas.csv` (108 registros limpios) y cálculo de indicadores por sucursal y producto con `groupby()`.
 3. **Visualizar (Matplotlib / Seaborn / Excel):** Gráficos ejecutivos de cumplimiento de metas, morosidad (>30 y >90 días), margen financiero neto (ingresos por intereses menos provisiones), importancia de variables y proyección trimestral, además de un tablero dinámico en Excel (`banco_horizonte_tablero_ejecutivo_v2.xlsx`).
 4. **Modelar (Scikit-learn):** Comparación de **Regresión Logística** (`Accuracy = 85,3 %`, `ROC-AUC = 0,754`) y **Árbol de Decisión** (`Accuracy = 83,3 %`, `ROC-AUC = 0,689`) para predecir la probabilidad de mora (>30 días), junto con una **Regresión Lineal** para proyectar las colocaciones del próximo trimestre.
-5. **Compartir y Documentar (Jupyter / Git / GitHub):** Cuaderno reproducible ejecutado (`proyecto_final_banco_horizonte.ipynb`), resumen ejecutivo de 1 página (`banco_horizonte_resumen_ejecutivo.docx`) y presentación ejecutiva de 9 diapositivas (`banco_horizonte_presentacion_directivos.pptx` / `.pdf`).
+5. **Compartir y Documentar (Jupyter / Git / GitHub):** Cuaderno reproducible ejecutado (`proyecto_final_banco_horizonte.ipynb`).
 
 ---
 
