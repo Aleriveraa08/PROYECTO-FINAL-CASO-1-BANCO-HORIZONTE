@@ -106,9 +106,6 @@ banco-horizonte-proyecto-final/
 ├── ventas_colon.csv
 ├── ventas_centralizadas.csv
 ├── cartera_clientes.csv
-├── banco_horizonte_tablero_ejecutivo_v2.xlsx
-├── banco_horizonte_resumen_ejecutivo.docx
-└── banco_horizonte_presentacion_directivos.pdf
 ```
 
 ```bash
